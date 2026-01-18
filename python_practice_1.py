@@ -1,0 +1,1 @@
+print("Julia Livakina, ІПЗ-2026")
